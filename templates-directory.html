@@ -1,0 +1,459 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Templates Directory — Resume, Business, Marketing & More</title>
+<meta name="description" content="Browse 70 hand-picked templates for resumes, business, marketing, social media, spreadsheets, presentations and websites. Filter by category, price and format." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#FDFBF6; --bg-2:#F5F0E6; --surface:#FFFFFF; --surface-2:#FFFEFB;
+    --ink:#1A1E1B; --ink-2:#4B5563; --ink-3:#6B7280; --line:#E7DFCE; --line-2:#EDE8DC;
+    --teal:#0F766E; --teal-dark:#0B5E57; --teal-soft:#E6F4F1;
+    --amber:#B45309; --amber-soft:#FEF3C7;
+    --green:#15803D; --green-soft:#DCFCE7;
+    --slate-soft:#F1F5F9; --shadow:0 1px 2px rgba(26,30,27,.05),0 10px 30px rgba(26,30,27,.06);
+    --radius:16px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#121512; --bg-2:#1A1E1A; --surface:#1E2320; --surface-2:#232925;
+      --ink:#F3F4F1; --ink-2:#C7CCC7; --ink-3:#9AA39C; --line:#2E3530; --line-2:#2A312C;
+      --teal:#2DD4BF; --teal-dark:#5EEAD4; --teal-soft:#123B36;
+      --amber:#FBBF24; --amber-soft:#3A2E0A;
+      --green:#4ADE80; --green-soft:#14301E;
+      --slate-soft:#232A26; --shadow:0 1px 2px rgba(0,0,0,.3),0 10px 30px rgba(0,0,0,.25);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Manrope",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  button,[role="button"],select,input{font:inherit}
+  button,select{cursor:pointer}
+  :focus-visible{outline:2px solid var(--teal);outline-offset:2px;border-radius:6px}
+
+  .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+  /* Top strip */
+  .topstrip{border-bottom:1px solid var(--line);background:var(--surface)}
+  .topstrip-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0;flex-wrap:wrap}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.02em;font-size:17px}
+  .brand-mark{width:36px;height:36px;border-radius:9px;background:var(--teal);color:#fff;display:grid;place-items:center;flex-shrink:0}
+  @media (prefers-color-scheme: dark){.brand-mark{color:#0B1F1C}}
+  .brand-mark svg{width:20px;height:20px}
+  .top-meta{font-size:13px;color:var(--ink-3);display:flex;gap:16px;flex-wrap:wrap}
+  .top-meta strong{color:var(--ink)}
+
+  /* Hero */
+  .hero{padding:38px 0 8px}
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:32px;align-items:end}
+  @media(max-width:820px){.hero-grid{grid-template-columns:1fr}}
+  .hero h1{font-family:"Lora",Georgia,serif;font-size:clamp(34px,5vw,56px);line-height:.98;letter-spacing:-.02em;margin:0 0 14px;font-weight:700}
+  .hero h1 em{font-style:italic;color:var(--teal)}
+  .hero p.lead{margin:0;color:var(--ink-2);font-size:17px;max-width:560px}
+  .hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+  .stat{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px}
+  .stat b{font-size:28px;line-height:1;display:block;letter-spacing:-.03em}
+  .stat span{font-size:12.5px;color:var(--ink-3);font-weight:600;letter-spacing:.02em;text-transform:uppercase}
+  @media(max-width:520px){.hero-stats{grid-template-columns:repeat(3,1fr)} .stat b{font-size:22px} .stat{padding:12px}}
+
+  /* Search */
+  .searchbar{margin:26px 0 0;background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:10px;display:flex;gap:10px;flex-wrap:wrap}
+  .search-field{flex:1;min-width:220px;display:flex;align-items:center;gap:10px;background:var(--bg);border:1px solid var(--line-2);border-radius:11px;padding:0 14px;min-height:48px}
+  .search-field svg{width:19px;height:19px;color:var(--ink-3);flex-shrink:0}
+  .search-field input{border:0;background:transparent;outline:none;width:100%;color:var(--ink);font-size:16px;min-height:44px}
+  .search-field input::placeholder{color:var(--ink-3)}
+  .controls{display:flex;gap:10px;flex-wrap:wrap}
+  .controls select{min-height:48px;border:1px solid var(--line-2);background:var(--bg);color:var(--ink);border-radius:11px;padding:0 12px;font-weight:600;font-size:14px}
+  .btn-clear{min-height:48px;padding:0 16px;border-radius:11px;border:1px solid var(--line);background:var(--surface);font-weight:700;font-size:14px}
+  .btn-clear:hover{border-color:var(--teal);color:var(--teal)}
+
+  /* Category pills */
+  .cats{padding:20px 0 4px}
+  .cats-label{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);margin-bottom:10px}
+  .pills{display:flex;flex-wrap:wrap;gap:8px}
+  .pill{min-height:38px;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--surface);font-weight:700;font-size:13.5px;color:var(--ink-2);display:inline-flex;align-items:center;gap:7px}
+  .pill small{font-weight:800;background:var(--bg-2);border-radius:999px;padding:1px 7px;font-size:11.5px}
+  .pill:hover{border-color:var(--teal);color:var(--teal)}
+  .pill.active{background:var(--teal);border-color:var(--teal);color:#fff}
+  @media (prefers-color-scheme: dark){.pill.active{color:#06201D}}
+  .pill.active small{background:rgba(255,255,255,.22);color:inherit}
+
+  /* Featured */
+  .featured{margin:26px 0 6px}
+  .section-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:14px}
+  .section-head h2{font-family:"Lora",Georgia,serif;font-size:24px;margin:0;letter-spacing:-.01em}
+  .section-head p{margin:0;color:var(--ink-3);font-size:13.5px}
+  .feat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  @media(max-width:900px){.feat-grid{grid-template-columns:1fr}}
+  .feat{background:var(--ink);color:#fff;border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:10px}
+  @media (prefers-color-scheme: dark){.feat{background:#E8EDE9;color:#121512}}
+  .feat .f-cat{font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;opacity:.75}
+  .feat h3{margin:0;font-size:19px;line-height:1.25;letter-spacing:-.01em}
+  .feat p{margin:0;font-size:14px;opacity:.85;line-height:1.55;flex:1}
+  .feat a{display:inline-flex;align-items:center;gap:6px;font-weight:800;font-size:14px;text-decoration:none;border-bottom:2px solid currentColor;padding-bottom:2px;align-self:flex-start;min-height:36px;align-items:center}
+  
+  /* Results */
+  .results-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:28px 0 14px}
+  .results-head h2{font-family:"Lora",Georgia,serif;font-size:24px;margin:0}
+  .results-count{color:var(--ink-3);font-size:14px;font-weight:600}
+  .fav-note{font-size:13px;color:var(--ink-3)}
+  .fav-note b{color:var(--teal)}
+
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  @media(max-width:980px){.grid{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:620px){.grid{grid-template-columns:1fr}}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px;display:flex;flex-direction:column;gap:10px;box-shadow:0 1px 0 rgba(0,0,0,.02)}
+  .card:hover{border-color:#CFC4A6;box-shadow:var(--shadow)}
+  @media (prefers-color-scheme: dark){.card:hover{border-color:#3A453E}}
+  .card-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+  .badges{display:flex;gap:6px;flex-wrap:wrap}
+  .badge{font-size:11px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;padding:4px 8px;border-radius:999px}
+  .badge-cat{background:var(--bg-2);color:var(--ink-2)}
+  .badge-free{background:var(--green-soft);color:var(--green)}
+  .badge-freemium{background:var(--amber-soft);color:var(--amber)}
+  .badge-paid{background:var(--slate-soft);color:var(--ink-2)}
+  .fav-btn{width:38px;height:38px;border-radius:999px;border:1px solid var(--line);background:var(--surface);display:grid;place-items:center;flex-shrink:0;color:var(--ink-3)}
+  .fav-btn svg{width:17px;height:17px}
+  .fav-btn.active{color:#DC2626;border-color:#FECACA;background:#FEF2F2}
+  @media (prefers-color-scheme: dark){.fav-btn.active{background:#3B1515;border-color:#5B2121}}
+  .card h3{margin:0;font-size:16.5px;line-height:1.3;letter-spacing:-.01em}
+  .card p.desc{margin:0;color:var(--ink-2);font-size:14px;line-height:1.55;flex:1}
+  .meta{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--ink-3);border-top:1px solid var(--line-2);padding-top:12px}
+  .meta span{display:inline-flex;align-items:center;gap:5px}
+  .meta svg{width:14px;height:14px;opacity:.8}
+  .card-actions{display:flex;gap:8px;margin-top:2px}
+  .btn-primary{flex:1;min-height:42px;display:inline-flex;align-items:center;justify-content:center;gap:7px;background:var(--teal);color:#fff;text-decoration:none;font-weight:800;font-size:14px;border-radius:10px;padding:10px 12px}
+  @media (prefers-color-scheme: dark){.btn-primary{color:#06201D}}
+  .btn-primary:hover{background:var(--teal-dark)}
+  .btn-primary svg{width:15px;height:15px}
+  .format-tag{font-size:12px;font-weight:700;color:var(--ink-3);align-self:center;white-space:nowrap}
+
+  .empty{display:none;background:var(--surface);border:1px dashed var(--line);border-radius:16px;padding:36px 20px;text-align:center}
+  .empty h3{margin:0 0 6px;font-family:"Lora",Georgia,serif;font-size:20px}
+  .empty p{margin:0;color:var(--ink-2)}
+
+  /* Guide */
+  .guide{margin:36px 0 0;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px}
+  .guide h2{font-family:"Lora",Georgia,serif;margin:0 0 6px;font-size:22px}
+  .guide p.intro{margin:0 0 16px;color:var(--ink-2);font-size:14.5px;max-width:700px}
+  .guide-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  @media(max-width:820px){.guide-grid{grid-template-columns:1fr}}
+  .guide-item b{display:block;margin-bottom:5px;font-size:15px}
+  .guide-item p{margin:0;color:var(--ink-2);font-size:14px}
+  .guide-item .num{width:30px;height:30px;border-radius:999px;background:var(--teal-soft);color:var(--teal);display:grid;place-items:center;font-weight:800;font-size:13px;margin-bottom:10px}
+
+  footer{margin:36px 0 0;border-top:1px solid var(--line);padding:22px 0 34px;color:var(--ink-3);font-size:13.5px}
+  footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  @media (prefers-reduced-motion: reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<div class="topstrip">
+  <div class="wrap topstrip-in">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 9v12"/></svg></span>
+      Templates Directory
+    </div>
+    <div class="top-meta">
+      <span><strong id="metaTotal">70</strong> templates</span>
+      <span><strong>10</strong> categories</span>
+      <span>Updated <strong>29 Nov 2026</strong></span>
+    </div>
+  </div>
+</div>
+
+<main class="wrap">
+  <section class="hero">
+    <div class="hero-grid">
+      <div>
+        <h1>Start from a good template, <em>not a blank page.</em></h1>
+        <p class="lead">Resumes, invoices, pitch decks, social posts, budgets and websites — hand-picked templates from trusted sources, with clear Free / Paid labels and the format upfront.</p>
+      </div>
+      <div class="hero-stats" aria-label="Directory stats">
+        <div class="stat"><b id="statTotal">70</b><span>Templates</span></div>
+        <div class="stat"><b id="statFree">38</b><span>Free to use</span></div>
+        <div class="stat"><b>26</b><span>Sources</span></div>
+      </div>
+    </div>
+
+    <form class="searchbar" id="searchForm" role="search">
+      <label class="search-field">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+        <input id="q" type="search" placeholder="Search — try “resume”, “invoice”, “pitch deck”, “Instagram”…" autocomplete="off" aria-label="Search templates" />
+      </label>
+      <div class="controls">
+        <select id="priceFilter" aria-label="Filter by price">
+          <option value="all">Price: All</option>
+          <option value="Free">Free only</option>
+          <option value="Freemium">Freemium</option>
+          <option value="Paid">Paid</option>
+        </select>
+        <select id="formatFilter" aria-label="Filter by format">
+          <option value="all">Format: All</option>
+          <option>Canva</option><option>Word / Docs</option><option>Excel / Sheets</option>
+          <option>PowerPoint / Slides</option><option>Figma</option><option>Notion</option>
+          <option>PDF</option><option>Web / HTML</option><option>Photoshop / AI</option>
+        </select>
+        <select id="sortBy" aria-label="Sort results">
+          <option value="popular">Sort: Most useful</option>
+          <option value="az">Sort: A – Z</option>
+          <option value="free">Sort: Free first</option>
+        </select>
+        <button type="button" class="btn-clear" id="clearBtn">Clear</button>
+      </div>
+    </form>
+  </section>
+
+  <section class="cats" aria-label="Categories">
+    <div class="cats-label">Browse by category</div>
+    <div class="pills" id="pills"></div>
+  </section>
+
+  <section class="featured" aria-label="Featured templates">
+    <div class="section-head">
+      <h2>Editor’s picks — start here</h2>
+      <p>Start here if you’re in a hurry — three everyday essentials, picked by hand.</p>
+    </div>
+    <div class="feat-grid">
+      <article class="feat">
+        <span class="f-cat">Resume &amp; CV · Canva</span>
+        <h3>Modern Professional Resume</h3>
+        <p>Clean single-page layout with a matching cover letter. ATS-friendly sections, easy to recolour, exports to PDF in one click.</p>
+        <a href="https://www.canva.com/resumes/templates/" target="_blank" rel="noopener">Open on Canva →</a>
+      </article>
+      <article class="feat">
+        <span class="f-cat">Spreadsheets · Excel / Sheets</span>
+        <h3>Monthly Budget Planner</h3>
+        <p>Income, bills, savings goals and spending by category — with automatic totals and a chart that shows where the money actually went.</p>
+        <a href="https://www.vertex42.com/ExcelTemplates/budget.html" target="_blank" rel="noopener">Open on Vertex42 →</a>
+      </article>
+      <article class="feat">
+        <span class="f-cat">Presentations · Slides</span>
+        <h3>Startup Pitch Deck</h3>
+        <p>Problem, solution, market, traction and ask — the 12-slide structure investors expect, with free Google Slides and PowerPoint versions.</p>
+        <a href="https://slidesgo.com/business" target="_blank" rel="noopener">Open on Slidesgo →</a>
+      </article>
+    </div>
+  </section>
+
+  <div class="results-head">
+    <h2 id="resultsTitle">All templates</h2>
+    <div>
+      <span class="results-count" id="resultsCount"></span>
+      <span class="fav-note" id="favNote"></span>
+    </div>
+  </div>
+
+  <section class="grid" id="grid" aria-live="polite"></section>
+  <div class="empty" id="empty">
+    <h3>No templates match that search</h3>
+    <p>Try a shorter word like “resume” or “invoice”, or clear the price / format filters above.</p>
+  </div>
+
+  <section class="guide" aria-label="How to choose a template">
+    <h2>How to pick the right one</h2>
+    <p class="intro">A pretty template that fights your tool wastes more time than it saves. Check these three things before you download anything.</p>
+    <div class="guide-grid">
+      <div class="guide-item"><span class="num">1</span><b>Match the format to your tool</b><p>If you work in Google Docs, pick a Docs/Word template — not a Photoshop file. Canva and Figma templates only edit inside Canva and Figma.</p></div>
+      <div class="guide-item"><span class="num">2</span><b>Read the licence, not just “Free”</b><p>“Free” often means free for personal use. For client or business work, check whether commercial use and resale are allowed on the source page.</p></div>
+      <div class="guide-item"><span class="num">3</span><b>For resumes, keep it ATS-simple</b><p>Single column, standard headings (Experience, Education, Skills) and no text inside images — applicant tracking systems read those best.</p></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Templates Directory — links go to the official source (Canva, Microsoft, Notion, Figma and others). Prices and free tiers can change; check the source page before you buy.</span>
+    <span>70 templates · Updated 29 Nov 2026</span>
+  </div>
+</footer>
+
+<script>
+var TEMPLATES = [
+  // Resume & CV
+  {t:"Modern Professional Resume", s:"Canva", c:"Resume & CV", p:"Free", f:"Canva", d:"Clean single-page resume with matching cover letter. ATS-friendly headings, easy colour change, one-click PDF export.", u:"https://www.canva.com/resumes/templates/", tags:"resume cv job fresher experienced", pop:99},
+  {t:"Microsoft Word Resume Collection", s:"Microsoft Create", c:"Resume & CV", p:"Free", f:"Word / Docs", d:"Official Word resumes — chronological, functional and entry-level layouts that open cleanly in Word and Google Docs.", u:"https://create.microsoft.com/en-us/templates/resumes", tags:"resume cv word microsoft ats", pop:92},
+  {t:"Google Docs Resume Templates", s:"Google Docs", c:"Resume & CV", p:"Free", f:"Word / Docs", d:"The built-in Docs gallery — Coral, Spearmint, Swiss and Serif resumes. No download needed, edits save to Drive.", u:"https://docs.google.com/document/", tags:"resume google docs free simple", pop:90},
+  {t:"Creative Designer Resume", s:"Adobe Express", c:"Resume & CV", p:"Freemium", f:"Canva", d:"Portfolio-first resume for designers and marketers, with space for work samples and a bold header.", u:"https://www.adobe.com/express/templates/resume", tags:"resume creative designer portfolio", pop:78},
+  {t:"ATS-Optimised Resume Pack", s:"Resume.io", c:"Resume & CV", p:"Freemium", f:"PDF", d:"Field-tested resume layouts built to pass applicant tracking systems, with a guided builder and example phrases.", u:"https://resume.io/resume-templates", tags:"resume ats builder job", pop:84},
+  {t:"Academic CV Template", s:"Template.net", c:"Resume & CV", p:"Freemium", f:"Word / Docs", d:"Long-form CV for researchers and teachers — publications, conferences and grants sections included.", u:"https://www.template.net/resume/cv/", tags:"cv academic research professor", pop:62},
+  {t:"Cover Letter Templates", s:"Canva", c:"Resume & CV", p:"Free", f:"Canva", d:"Matching cover letters for the Canva resume set — same fonts and colours, so your application looks like one set.", u:"https://www.canva.com/cover-letters/templates/", tags:"cover letter job application", pop:81},
+  {t:"LinkedIn & Resume Bundle", s:"Envato Elements", c:"Resume & CV", p:"Paid", f:"Photoshop / AI", d:"Premium bundle: resume, cover letter, portfolio page and matching social banners in AI, PSD and Word.", u:"https://elements.envato.com/graphic-templates/resume", tags:"resume bundle premium designer", pop:58},
+  // Business
+  {t:"Business Plan Template", s:"Smartsheet", c:"Business", p:"Free", f:"Word / Docs", d:"Complete business plan outline — executive summary, market analysis, financials and milestones, in Word and Sheets.", u:"https://www.smartsheet.com/content/business-plan-templates", tags:"business plan startup funding", pop:88},
+  {t:"One-Page Business Proposal", s:"Canva", c:"Business", p:"Free", f:"Canva", d:"Short proposal for freelancers and agencies: scope, timeline, price and terms on pages clients actually read.", u:"https://www.canva.com/proposals/templates/", tags:"proposal freelance agency client", pop:83},
+  {t:"Invoice Templates — Canva", s:"Canva", c:"Business", p:"Free", f:"Canva", d:"Clean invoices for freelancers, shops and services. Add your logo, tax and payment details, export as PDF.", u:"https://www.canva.com/invoices/templates/", tags:"invoice billing freelance payment", pop:94},
+  {t:"Free Invoice Generator Templates", s:"Invoice Simple", c:"Business", p:"Freemium", f:"PDF", d:"Fill-in invoice that calculates totals and tax automatically. Good for one-off billing without accounting software.", u:"https://www.invoicesimple.com/invoice-template", tags:"invoice generator billing tax", pop:76},
+  {t:"Project Plan & Gantt Templates", s:"Smartsheet", c:"Business", p:"Free", f:"Excel / Sheets", d:"Project timelines, Gantt charts and task trackers in Excel and Sheets formats, with dependencies pre-built.", u:"https://www.smartsheet.com/templates", tags:"project plan gantt timeline management", pop:80},
+  {t:"Business Card Templates", s:"Adobe Express", c:"Business", p:"Freemium", f:"Canva", d:"Print-ready business cards with bleed and safe zones marked. Minimal, corporate and creative styles.", u:"https://www.adobe.com/express/templates/business-card", tags:"business card visiting card print", pop:71},
+  {t:"Company Profile / Brochure", s:"Freepik", c:"Business", p:"Freemium", f:"Photoshop / AI", d:"Multi-page company profile brochures in AI and PSD — services, team, clients and contact pages laid out.", u:"https://www.freepik.com/search?format=search&query=company%20profile%20brochure", tags:"brochure company profile corporate", pop:60},
+  {t:"Meeting Agenda & Minutes Pack", s:"Microsoft Create", c:"Business", p:"Free", f:"Word / Docs", d:"Agenda, minutes and action-item trackers in Word — the boring documents, done properly and consistently.", u:"https://create.microsoft.com/en-us", tags:"meeting agenda minutes office", pop:66},
+  // Marketing
+  {t:"Social Media Content Calendar", s:"HubSpot", c:"Marketing", p:"Free", f:"Excel / Sheets", d:"Plan a month of posts across Instagram, LinkedIn, X and YouTube in one sheet, with status and link columns.", u:"https://www.hubspot.com/resources/templates", tags:"social media calendar content planning", pop:86},
+  {t:"Marketing Plan Template", s:"HubSpot", c:"Marketing", p:"Free", f:"Word / Docs", d:"Annual and quarterly marketing plans — goals, channels, budget and KPIs in a fill-in framework.", u:"https://www.hubspot.com/resources/templates", tags:"marketing plan strategy budget", pop:79},
+  {t:"Email Newsletter Templates", s:"Canva", c:"Marketing", p:"Free", f:"Canva", d:"Announcement, sale and weekly-digest email graphics and layouts that export cleanly for most email tools.", u:"https://www.canva.com/email-headers/templates/", tags:"email newsletter marketing header", pop:73},
+  {t:"Flyer & Poster Templates", s:"Canva", c:"Marketing", p:"Free", f:"Canva", d:"Sale, event and opening posters in A4 and US Letter, print-ready with bright, readable layouts.", u:"https://www.canva.com/flyers/templates/", tags:"flyer poster event sale print", pop:85},
+  {t:"Brand Kit & Logo Templates", s:"Adobe Express", c:"Marketing", p:"Freemium", f:"Canva", d:"Logo variations, colour palettes and brand boards to keep every post and document looking like one brand.", u:"https://www.adobe.com/express/templates/logo", tags:"logo branding brand kit identity", pop:77},
+  {t:"Ad Creative Templates (Meta / Google)", s:"Canva", c:"Marketing", p:"Freemium", f:"Canva", d:"Sized ad sets for Facebook, Instagram and display — headline, image and CTA zones already placed.", u:"https://www.canva.com/ads/templates/", tags:"ads facebook instagram advertising creative", pop:74},
+  {t:"Marketing Templates Library", s:"Template.net", c:"Marketing", p:"Freemium", f:"Word / Docs", d:"Large mixed library — campaigns, briefs, media plans and reports in Word, Sheets and Slides formats.", u:"https://www.template.net/marketing/", tags:"marketing campaign brief media plan", pop:61},
+  // Social Media
+  {t:"Instagram Post Templates", s:"Canva", c:"Social Media", p:"Free", f:"Canva", d:"Quote, sale, carousel and announcement posts in 1080×1080 and portrait sizes, in consistent style packs.", u:"https://www.canva.com/instagram-posts/templates/", tags:"instagram post social carousel", pop:93},
+  {t:"Instagram Story & Reel Covers", s:"Adobe Express", c:"Social Media", p:"Freemium", f:"Canva", d:"Story highlights, reel covers and announcement stories with safe zones for text and stickers.", u:"https://www.adobe.com/express/templates/instagram-story", tags:"instagram story reel cover highlight", pop:82},
+  {t:"YouTube Thumbnail Templates", s:"Canva", c:"Social Media", p:"Free", f:"Canva", d:"High-contrast thumbnails with big readable type — gaming, tutorial, vlog and review styles.", u:"https://www.canva.com/youtube-thumbnails/templates/", tags:"youtube thumbnail video creator", pop:91},
+  {t:"YouTube Banner & Channel Art", s:"Freepik", c:"Social Media", p:"Freemium", f:"Photoshop / AI", d:"Channel banners with TV / mobile / desktop safe areas marked, in PSD and AI formats.", u:"https://www.freepik.com/search?format=search&query=youtube%20banner", tags:"youtube banner channel art", pop:68},
+  {t:"LinkedIn Post & Banner Templates", s:"Canva", c:"Social Media", p:"Free", f:"Canva", d:"Professional carousels, article covers and profile banners sized exactly for LinkedIn.", u:"https://www.canva.com/linkedin-posts/templates/", tags:"linkedin professional carousel banner", pop:75},
+  {t:"Pinterest Pin Templates", s:"Canva", c:"Social Media", p:"Free", f:"Canva", d:"Tall 2:3 pins for blogs, recipes and products — headline space at top, image below, built to get saves.", u:"https://www.canva.com/pinterest-pins/templates/", tags:"pinterest pin blog traffic", pop:67},
+  {t:"Social Media Kit — Premium Pack", s:"Creative Market", c:"Social Media", p:"Paid", f:"Photoshop / AI", d:"Complete matched kits: posts, stories, banners and covers for every platform in one visual style.", u:"https://creativemarket.com/templates", tags:"social media kit premium bundle pack", pop:59},
+  // Documents & Letters
+  {t:"Formal Letter Templates", s:"Microsoft Create", c:"Documents & Letters", p:"Free", f:"Word / Docs", d:"Business, resignation, recommendation and request letters with correct formatting and salutations.", u:"https://create.microsoft.com/en-us/templates/letters", tags:"letter formal resignation recommendation", pop:72},
+  {t:"Agreement & Contract Templates", s:"Template.net", c:"Documents & Letters", p:"Freemium", f:"Word / Docs", d:"Freelance, service and rental agreement outlines. Use as a starting draft — get legal review before signing.", u:"https://www.template.net/agreement/", tags:"contract agreement freelance legal draft", pop:70},
+  {t:"Certificate Templates", s:"Canva", c:"Documents & Letters", p:"Free", f:"Canva", d:"Course completion, appreciation and award certificates with seal and signature lines, print-ready.", u:"https://www.canva.com/certificates/templates/", tags:"certificate award course completion", pop:84},
+  {t:"Report Templates — Word", s:"Microsoft Create", c:"Documents & Letters", p:"Free", f:"Word / Docs", d:"School, project and business reports with cover page, table of contents and styled headings.", u:"https://create.microsoft.com/en-us", tags:"report school project business word", pop:69},
+  {t:"Resume Letterhead & Stationery", s:"Adobe Express", c:"Documents & Letters", p:"Freemium", f:"Canva", d:"Letterheads that match your logo and colours, for invoices, letters and quotes that look professional.", u:"https://www.adobe.com/express/templates/letterhead", tags:"letterhead stationery branding office", pop:57},
+  {t:"Google Docs Letter & Memo Gallery", s:"Google Docs", c:"Documents & Letters", p:"Free", f:"Word / Docs", d:"Built-in letters, project proposals and meeting notes in Docs — simple, shareable and comment-friendly.", u:"https://docs.google.com/document/", tags:"google docs letter memo proposal notes", pop:71},
+  {t:"NDA & HR Document Pack", s:"Smartsheet", c:"Documents & Letters", p:"Free", f:"Word / Docs", d:"HR starter pack — offer letter, NDA outline, onboarding checklist and employee record sheets.", u:"https://www.smartsheet.com/templates", tags:"nda hr offer letter onboarding employee", pop:63},
+  // Spreadsheets & Finance
+  {t:"Monthly Budget Planner", s:"Vertex42", c:"Spreadsheets & Finance", p:"Free", f:"Excel / Sheets", d:"The classic free budget spreadsheet — income, bills and categories with automatic totals and charts.", u:"https://www.vertex42.com/ExcelTemplates/budget.html", tags:"budget money personal finance monthly", pop:95},
+  {t:"Invoice Spreadsheet Template", s:"Vertex42", c:"Spreadsheets & Finance", p:"Free", f:"Excel / Sheets", d:"Printable Excel invoice with tax, discounts and totals calculated — no macros needed.", u:"https://www.vertex42.com/ExcelTemplates/invoice-template.html", tags:"invoice excel billing spreadsheet", pop:81},
+  {t:"Expense Tracker — Sheets", s:"Google Sheets", c:"Spreadsheets & Finance", p:"Free", f:"Excel / Sheets", d:"Built-in Sheets gallery trackers for monthly budget and annual expenses, ready in two clicks.", u:"https://docs.google.com/spreadsheets/", tags:"expense tracker google sheets budget", pop:83},
+  {t:"Small Business Accounting Pack", s:"Smartsheet", c:"Spreadsheets & Finance", p:"Free", f:"Excel / Sheets", d:"Income statement, balance sheet, cash-flow and expense sheets sized for a small business.", u:"https://www.smartsheet.com/templates", tags:"accounting bookkeeping small business finance", pop:74},
+  {t:"Loan & EMI Calculator Sheets", s:"Vertex42", c:"Spreadsheets & Finance", p:"Free", f:"Excel / Sheets", d:"Amortisation schedules for home, car and personal loans — see interest vs principal for every payment.", u:"https://www.vertex42.com/Calculators/loan-calculators.html", tags:"loan emi calculator mortgage interest", pop:76},
+  {t:"Inventory Tracker Template", s:"Smartsheet", c:"Spreadsheets & Finance", p:"Free", f:"Excel / Sheets", d:"Stock levels, reorder points and supplier columns for shops and warehouses, in Excel and Sheets.", u:"https://www.smartsheet.com/templates", tags:"inventory stock shop warehouse tracker", pop:65},
+  {t:"Payroll & Salary Sheet", s:"Template.net", c:"Spreadsheets & Finance", p:"Freemium", f:"Excel / Sheets", d:"Monthly payroll sheet with deductions, allowances and payslip layout for small teams.", u:"https://www.template.net/payroll/", tags:"payroll salary payslip employee hr", pop:60},
+  // Presentations
+  {t:"Startup Pitch Deck", s:"Slidesgo", c:"Presentations", p:"Free", f:"PowerPoint / Slides", d:"Investor-ready structure — problem, solution, market, traction, team and ask — for Slides and PowerPoint.", u:"https://slidesgo.com/business", tags:"pitch deck startup investor funding slides", pop:89},
+  {t:"Free PowerPoint Templates", s:"SlidesCarnival", c:"Presentations", p:"Free", f:"PowerPoint / Slides", d:"No-attribution PowerPoint and Google Slides themes — business, education, creative and minimal sets.", u:"https://www.slidescarnival.com", tags:"powerpoint slides free themes presentation", pop:87},
+  {t:"Business Presentation Templates", s:"Canva", c:"Presentations", p:"Free", f:"Canva", d:"Quarterly reviews, proposals and company introductions with charts and photo layouts built in.", u:"https://www.canva.com/presentations/templates/", tags:"presentation business review proposal slides", pop:85},
+  {t:"Microsoft PowerPoint Template Gallery", s:"Microsoft Create", c:"Presentations", p:"Free", f:"PowerPoint / Slides", d:"Official PowerPoint themes and pitch, training and report decks that work offline in PowerPoint.", u:"https://create.microsoft.com/en-us/templates/presentations", tags:"powerpoint microsoft official themes deck", pop:80},
+  {t:"Education & Lesson Slides", s:"Slidesgo", c:"Presentations", p:"Free", f:"PowerPoint / Slides", d:"Classroom decks for teachers — lessons, quizzes and school projects with playful, readable layouts.", u:"https://slidesgo.com/education", tags:"education teacher school lesson classroom slides", pop:78},
+  {t:"Premium Presentation Themes", s:"Envato Elements", c:"Presentations", p:"Paid", f:"PowerPoint / Slides", d:"Large premium Keynote and PowerPoint themes with icon sets, charts and device mockups included.", u:"https://elements.envato.com/presentation-templates", tags:"presentation premium keynote powerpoint theme", pop:64},
+  {t:"Infographic Slides Pack", s:"Freepik", c:"Presentations", p:"Freemium", f:"PowerPoint / Slides", d:"Timeline, process, comparison and chart slides you can drop into any deck to explain numbers visually.", u:"https://www.freepik.com/search?format=search&query=infographic%20presentation", tags:"infographic chart data slides visual", pop:70},
+  // Design & Creative
+  {t:"Figma Community Templates", s:"Figma", c:"Design & Creative", p:"Free", f:"Figma", d:"Free UI kits, wireframes, portfolios and design systems shared by the Figma community — duplicate and edit.", u:"https://www.figma.com/community", tags:"figma ui kit wireframe design system free", pop:90},
+  {t:"Portfolio Website Templates — Figma", s:"Figma", c:"Design & Creative", p:"Freemium", f:"Figma", d:"Designer and developer portfolio layouts with case-study pages, ready to hand off or publish.", u:"https://www.figma.com/community/website-templates", tags:"portfolio figma designer website case study", pop:73},
+  {t:"Free Mockup Templates", s:"Freepik", c:"Design & Creative", p:"Freemium", f:"Photoshop / AI", d:"Phone, t-shirt, packaging and billboard mockups in PSD — drop your design in and export a realistic photo.", u:"https://www.freepik.com/mockups", tags:"mockup psd tshirt phone packaging design", pop:82},
+  {t:"Resume & Portfolio — Behance Style", s:"Adobe Express", c:"Design & Creative", p:"Freemium", f:"Canva", d:"Visual portfolio pages and one-page sites for photographers, designers and illustrators.", u:"https://www.adobe.com/express/templates/portfolio", tags:"portfolio photographer designer visual", pop:66},
+  {t:"Icon & Illustration Packs", s:"Envato Elements", c:"Design & Creative", p:"Paid", f:"Photoshop / AI", d:"Premium icon sets and illustrations in consistent styles, with commercial licence included in the subscription.", u:"https://elements.envato.com/graphics", tags:"icons illustration premium graphics licence", pop:61},
+  {t:"Wedding Invitation Templates", s:"Canva", c:"Design & Creative", p:"Free", f:"Canva", d:"Wedding, engagement and birthday invitations — printable and WhatsApp-shareable digital versions.", u:"https://www.canva.com/invitations/templates/wedding/", tags:"wedding invitation card shaadi birthday", pop:86},
+  {t:"Menu Templates for Cafés & Restaurants", s:"Canva", c:"Design & Creative", p:"Free", f:"Canva", d:"Food and drinks menus with price columns and photo spots, in print and QR-code digital sizes.", u:"https://www.canva.com/menus/templates/", tags:"menu restaurant cafe food price list", pop:77},
+  // Website & Landing
+  {t:"Webflow Website Templates", s:"Webflow", c:"Website & Landing", p:"Freemium", f:"Web / HTML", d:"Responsive business, portfolio and e-commerce site templates with CMS built in — free and premium.", u:"https://webflow.com/templates", tags:"website webflow business ecommerce responsive", pop:79},
+  {t:"Free WordPress Themes", s:"WordPress.org", c:"Website & Landing", p:"Free", f:"Web / HTML", d:"The official free theme directory — blog, business, shop and portfolio themes, all reviewed by WordPress.", u:"https://wordpress.org/themes/", tags:"wordpress theme blog website free", pop:84},
+  {t:"Wix Website Templates", s:"Wix", c:"Website & Landing", p:"Freemium", f:"Web / HTML", d:"Drag-and-drop site templates for shops, restaurants, portfolios and bookings — no code needed.", u:"https://www.wix.com/website/templates", tags:"wix website builder shop portfolio no code", pop:72},
+  {t:"Landing Page Templates — Figma to Web", s:"Figma", c:"Website & Landing", p:"Free", f:"Figma", d:"SaaS and product landing pages in Figma with hero, features, pricing and FAQ sections ready.", u:"https://www.figma.com/community/landing-page-templates", tags:"landing page saas product figma hero pricing", pop:75},
+  {t:"Shopify Store Themes", s:"Shopify", c:"Website & Landing", p:"Freemium", f:"Web / HTML", d:"Official free and premium e-commerce themes with product, cart and checkout pages designed to sell.", u:"https://themes.shopify.com", tags:"shopify ecommerce store theme shop online", pop:71},
+  {t:"HTML Admin Dashboard Templates", s:"Creative Market", c:"Website & Landing", p:"Paid", f:"Web / HTML", d:"Premium dashboard and admin UI templates in HTML, React and Figma for SaaS products.", u:"https://creativemarket.com/templates", tags:"dashboard admin ui saas html react premium", pop:56},
+  // Productivity & Notion
+  {t:"Notion Template Gallery", s:"Notion", c:"Productivity & Notion", p:"Free", f:"Notion", d:"Official gallery — habit trackers, project hubs, wikis, CRMs and student dashboards, one-click duplicate.", u:"https://www.notion.com/templates", tags:"notion productivity planner dashboard wiki", pop:92},
+  {t:"Notion Resume & Portfolio Pages", s:"Notion", c:"Productivity & Notion", p:"Free", f:"Notion", d:"Public resume and portfolio pages hosted on Notion — share one link instead of attaching a PDF.", u:"https://www.notion.com/templates/category/resume", tags:"notion resume portfolio link share", pop:69},
+  {t:"Project Management Templates — Asana", s:"Asana", c:"Productivity & Notion", p:"Free", f:"Web / HTML", d:"Launch plans, sprint boards and campaign trackers inside Asana, with tasks and owners pre-made.", u:"https://asana.com/templates", tags:"asana project management tasks sprint plan", pop:67},
+  {t:"ClickUp Template Library", s:"ClickUp", c:"Productivity & Notion", p:"Free", f:"Web / HTML", d:"Docs, goals, HR, marketing and engineering templates that load straight into a ClickUp workspace.", u:"https://clickup.com/templates", tags:"clickup workspace tasks docs goals template", pop:64},
+  {t:"Miro Brainstorm & Workshop Boards", s:"Miro", c:"Productivity & Notion", p:"Freemium", f:"Web / HTML", d:"Mind maps, retros, journey maps and workshop boards for team sessions, free to duplicate.", u:"https://miro.com/templates/", tags:"miro whiteboard brainstorm workshop mind map team", pop:74},
+  {t:"Airtable Base Templates", s:"Airtable", c:"Productivity & Notion", p:"Freemium", f:"Web / HTML", d:"Content calendars, inventories, CRMs and event bases — spreadsheet power with app-like views.", u:"https://www.airtable.com/templates", tags:"airtable database crm calendar inventory base", pop:63}
+];
+
+var CATS = ["All","Resume & CV","Business","Marketing","Social Media","Documents & Letters","Spreadsheets & Finance","Presentations","Design & Creative","Website & Landing","Productivity & Notion"];
+var state = {cat:"All", q:"", price:"all", format:"all", sort:"popular"};
+var favs = {};
+
+var grid = document.getElementById('grid');
+var emptyEl = document.getElementById('empty');
+var pillsEl = document.getElementById('pills');
+var countEl = document.getElementById('resultsCount');
+var titleEl = document.getElementById('resultsTitle');
+var favNote = document.getElementById('favNote');
+
+document.getElementById('statTotal').textContent = TEMPLATES.length;
+document.getElementById('metaTotal').textContent = TEMPLATES.length;
+document.getElementById('statFree').textContent = TEMPLATES.filter(function(x){return x.p==="Free"}).length;
+
+function esc(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;")}
+function badgeClass(p){return p==="Free"?"badge-free":(p==="Freemium"?"badge-freemium":"badge-paid")}
+
+function renderPills(){
+  pillsEl.innerHTML = CATS.map(function(c){
+    var n = c==="All" ? TEMPLATES.length : TEMPLATES.filter(function(x){return x.c===c}).length;
+    return '<button type="button" class="pill'+(state.cat===c?' active':'')+'" data-cat="'+esc(c)+'">'+esc(c)+' <small>'+n+'</small></button>';
+  }).join('');
+  var btns = pillsEl.querySelectorAll('.pill');
+  for(var i=0;i<btns.length;i++){ btns[i].addEventListener('click', function(){ state.cat=this.getAttribute('data-cat'); renderPills(); render(); }); }
+}
+
+function filtered(){
+  var q = state.q.trim().toLowerCase();
+  var list = TEMPLATES.filter(function(x){
+    if(state.cat!=="All" && x.c!==state.cat) return false;
+    if(state.price!=="all" && x.p!==state.price) return false;
+    if(state.format!=="all" && x.f!==state.format) return false;
+    if(q){
+      var hay = (x.t+" "+x.s+" "+x.c+" "+x.f+" "+x.tags+" "+x.d).toLowerCase();
+      var words = q.split(/\s+/);
+      for(var i=0;i<words.length;i++){ if(hay.indexOf(words[i])===-1) return false; }
+    }
+    return true;
+  });
+  if(state.sort==="az") list.sort(function(a,b){return a.t.localeCompare(b.t)});
+  else if(state.sort==="free") list.sort(function(a,b){var o={Free:0,Freemium:1,Paid:2}; return o[a.p]-o[b.p] || b.pop-a.pop});
+  else list.sort(function(a,b){return b.pop-a.pop});
+  return list;
+}
+
+function heartSVG(active){
+  return '<svg viewBox="0 0 24 24" fill="'+(active?'currentColor':'none')+'" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21.2l7.8-7.7 1-1a5.5 5.5 0 0 0 0-7.9z"/></svg>';
+}
+
+function render(){
+  var list = filtered();
+  titleEl.textContent = state.cat==="All" ? "All templates" : state.cat;
+  countEl.textContent = "Showing " + list.length + " of " + TEMPLATES.length + " templates";
+  var favCount = Object.keys(favs).filter(function(k){return favs[k]}).length;
+  favNote.innerHTML = favCount ? " · <b>♥ " + favCount + " shortlisted</b> in this session" : "";
+  emptyEl.style.display = list.length ? "none" : "block";
+  grid.innerHTML = list.map(function(x, idx){
+    var key = x.t;
+    var isFav = !!favs[key];
+    return '<article class="card">'
+      + '<div class="card-top"><div class="badges"><span class="badge badge-cat">'+esc(x.c)+'</span><span class="badge '+badgeClass(x.p)+'">'+esc(x.p)+'</span></div>'
+      + '<button type="button" class="fav-btn'+(isFav?' active':'')+'" data-fav="'+esc(key)+'" aria-label="Shortlist '+esc(x.t)+'" aria-pressed="'+isFav+'">'+heartSVG(isFav)+'</button></div>'
+      + '<h3>'+esc(x.t)+'</h3>'
+      + '<p class="desc">'+esc(x.d)+'</p>'
+      + '<div class="meta"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20 15 15 0 0 1 0-20z"/></svg>'+esc(x.s)+'</span><span>'+esc(x.f)+'</span></div>'
+      + '<div class="card-actions"><a class="btn-primary" href="'+x.u+'" target="_blank" rel="noopener">Get template <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M7 17L17 7M9 7h8v8"/></svg></a></div>'
+      + '</article>';
+  }).join('');
+  var fbs = grid.querySelectorAll('[data-fav]');
+  for(var i=0;i<fbs.length;i++){
+    fbs[i].addEventListener('click', function(){
+      var k = this.getAttribute('data-fav');
+      favs[k] = !favs[k];
+      render();
+    });
+  }
+}
+
+var qInput = document.getElementById('q');
+var timer;
+qInput.addEventListener('input', function(){ clearTimeout(timer); var v=this.value; timer=setTimeout(function(){ state.q=v; render(); },120); });
+document.getElementById('priceFilter').addEventListener('change', function(){ state.price=this.value; render(); });
+document.getElementById('formatFilter').addEventListener('change', function(){ state.format=this.value; render(); });
+document.getElementById('sortBy').addEventListener('change', function(){ state.sort=this.value; render(); });
+document.getElementById('searchForm').addEventListener('submit', function(e){ e.preventDefault(); });
+document.getElementById('clearBtn').addEventListener('click', function(){
+  state={cat:"All",q:"",price:"all",format:"all",sort:"popular"};
+  qInput.value=""; document.getElementById('priceFilter').value="all";
+  document.getElementById('formatFilter').value="all"; document.getElementById('sortBy').value="popular";
+  renderPills(); render();
+});
+
+renderPills();
+render();
+</script>
+</body>
+</html>
